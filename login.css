@@ -1,0 +1,335 @@
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      color: #fff;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+    }
+
+    .container {
+      position: relative;
+      width: 750px;
+      height: 450px;
+      border: 2px solid gold;
+      box-shadow: 0 0 25px #00c3fb;
+      overflow: hidden;
+      background:linear-gradient(45deg,black,skyblue);
+    }
+
+    .fbox {
+      position: absolute;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .fbox.login {
+      left: 0;
+      padding: 0 40px;
+    }
+
+    .fbox.register {
+      right: 0;
+      padding: 0 60px;
+    }
+
+    .fbox.login .animation {
+      transform: translateX(0);
+      opacity: 1;
+      transition: 0.7s;
+    }
+
+    .container.active .fbox.login .animation {
+      transform: translateX(-120%);
+      opacity: 0;
+      font-size: 25px;
+    }
+
+    .fbox.register .animation {
+      transform: translateX(120%);
+      opacity: 0;
+      filter: blur(10px);
+      transition: 0.7s ease;
+    }
+
+    .container.active .fbox.register .animation {
+      transform: translateX(0);
+      opacity: 1;
+      filter: blur(0);
+    }
+
+    .fbox h2 {
+      font-size: 32px;
+      text-align: center;
+    }
+
+   
+
+    .box input {
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      border: none;
+      outline: none;
+      border-bottom: 2px solid #fff;
+      font-size: 16px;
+      font-weight: 600;
+      padding-right: 25px;
+      transition: 0.5s;
+      color: white;
+    }
+
+  .box label {
+     position: absolute;
+      top: 50%;
+      left: 0;
+      transform: translateY(-50%);
+      transition: 0.5s;
+    }
+    
+
+    .box input:focus,
+    .box input:valid {
+      border-bottom-color: aqua;
+    }
+
+    .box input:focus ~ label,
+    .box input:valid ~ label {
+      top: -5px;
+      color: aqua;
+    }
+
+   
+    .welcome{
+        font-size: 35px;
+        text-align: center;
+    }
+
+     .box {
+      position: relative;
+      width: 100%;
+      height: 50px;
+      margin-top: 25px;
+    }
+    .btn {
+      width: 100%;
+      height: 45px;
+      background: transparent;
+     border-radius: 40px;
+      border: 2px solid aqua;
+      cursor: pointer;
+      font-size: 16px;
+    font-weight: 600;
+      position: relative;
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .btn::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 300%;
+      background: linear-gradient(black, aqua, black, aqua);
+      top: -100%;
+      left: 0;
+      z-index: -1;
+      transition: 0.5s;
+    }
+
+    .btn:hover::before {
+      top: 0;
+    }
+
+    .rlink {
+      text-align: center;
+      margin: 20px 0 10px;
+      font-size: 14px;
+    }
+
+    .rlink a {
+      color: aqua;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .rlink a:hover {
+      text-decoration: underline;
+    }
+
+   
+
+    .contant.login {
+      right: 0;
+      text-align: right;
+      padding: 0 40px 60px 150px;
+    }
+
+    .contant.register {
+      left: 0;
+      text-align: left;
+      padding: 0 150px 60px 40px;
+      pointer-events: none;
+    }
+ .contant {
+      position: absolute;
+      top: 0;
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center; }
+    .contant .animation {
+      transition: 0.7s ease;
+      transition-delay: 0.1s ;
+    }
+
+    .container.active .contant.login .animation {
+      transform: translateX(120%);
+      opacity: 0;
+      filter: blur(10px);
+     transition-delay: 0.1s ;
+    }
+
+    .contant.register .animation {
+      transform: translateX(-120%);
+     opacity: 0;
+      filter: blur(10px);
+    }
+
+   
+
+    .bshap {
+      position: absolute;
+      top: -5px;
+     right: 0;
+      width: 850px;
+      height: 600px;
+      /* background: linear-gradient(45deg, black , skyblue); */
+      background-color: black;
+      transform: rotate(10deg) skewY(40deg);
+      transform-origin: bottom right;
+      transition: 1.5s ease;
+      transition-delay: 1.6s;
+      border: 2px solid gold;
+    }
+
+    .container.active .bshap {
+      transform: rotate(0) skewY(0);
+     transition-delay: 0.5s;
+    }
+ .container.active .contant.register .animation {
+      transform: translateX(0);
+      opacity: 1;
+      filter: blur(0);
+      transition-delay: 0.1s ;
+    }
+    .bshap2 {
+      position: absolute;
+    top: 100%;
+      left: 250px;
+      width: 850px;
+      height: 700px;
+      background: linear-gradient(45deg,black,skyblue);
+      border-top: 3px solid gold;
+      transform-origin: bottom left;
+      transition: 1.5s ease;
+    }
+
+    .container.active .bshap2 {
+      transform: rotate(-11deg) skewY(-41deg);
+      transition-delay: 1.2s;
+    }
+@media (max-width: 768px) {
+   
+    .fbox.login {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto; 
+        z-index: 10;
+    }
+    .container.active .fbox.login {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        z-index: 1;
+    }
+
+    .bshap, 
+    .bshap2, 
+    .contant {
+        display: none !important; 
+        pointer-events: none !important; 
+    }
+
+   
+ .container {
+        width: 90%;
+        max-width: 400px;
+        height: 600px; 
+        border: 2px solid aqua;
+        box-shadow: 0 0 15px aqua;
+        position: relative;
+    }
+    .fbox .animation {
+        transform: translate(0) !important;
+        opacity: 1 !important;
+        filter: blur(0) !important;
+        transition: none !important;
+    }
+    .box input {
+        position: relative;
+        z-index: 50; 
+        cursor: text;
+    }
+    
+    .btn {
+        position: relative;
+        z-index: 50; 
+        cursor: pointer;
+    }
+
+  
+   
+    .fbox.register {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none; 
+        z-index: 1;
+        position: absolute; 
+    }
+
+    
+
+    .container.active .fbox.register {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto; 
+        z-index: 10;
+    }
+
+    .fbox {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        padding: 0 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        transition: opacity 0.5s ease, visibility 0.5s;
+    }
+    
+}
